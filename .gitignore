@@ -1,0 +1,13 @@
+# This repo tracks only the agent map. Every project folder is its own git repo.
+/*
+!/.gitignore
+!/AGENTS.md
+!/CLAUDE.md
+!/CONTEXT.md
+!/_shared/
+!/_templates/
+!/_tools/
+!/01_new-showcase/
+!/02_kit-change/
+!/03_website/
+__pycache__/
