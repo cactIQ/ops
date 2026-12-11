@@ -1,6 +1,8 @@
-# Brand - VizoraB by CactIQ
+# Brand - Vizora Build by CactIQ
 
-Renamed from BuildIQ on 2026-12-11 (owner). Until the owner supplies new artwork, the logo files are still the BuildIQ gold
+Renamed from BuildIQ on 2026-12-11 (owner): first "VizoraB", then the same day "Vizora Build", with new artwork (a gold-and-steel
+VB monogram with a star, and a lockup with the VIZORA BUILD wordmark; on the website since 2026-12-11). The showcase kit
+and Portfolio still show the BuildIQ gold
 ribbon marks below; folder, file and repo names that say BuildIQ (BuildIQ-site, BuildIQ-logo-kit, buildiq-*.png, the
 GitHub repos) are unchanged on purpose.
 
