@@ -1,6 +1,6 @@
 # CactIQ - agent map
 
-CactIQ's BuildIQ makes real-time 3D showcases that let builders sell projects before they are built. This folder holds
+CactIQ's VizoraB makes real-time 3D showcases that let builders sell projects before they are built. This folder holds
 every repo behind it; this file routes you to the right one and holds nothing else.
 
 Read [_shared/house-rules.md](_shared/house-rules.md) before any change. It applies in every repo.
@@ -13,7 +13,7 @@ Read [_shared/house-rules.md](_shared/house-rules.md) before any change. It appl
 | `_shared/` | rules every agent follows: [house rules](_shared/house-rules.md), [brand](_shared/brand.md), [this machine](_shared/machine.md) |
 | `01_new-showcase/` | the pipeline from client material to a published showcase |
 | `02_kit-change/` | how a change to the shared engine reaches the projects |
-| `03_website/` | the BuildIQ brand website |
+| `03_website/` | the VizoraB brand website |
 | `_templates/` | blank STATUS and check files to copy |
 | `_tools/` | `links.py`: checks every link and input path here |
 

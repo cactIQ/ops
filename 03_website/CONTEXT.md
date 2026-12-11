@@ -1,4 +1,4 @@
-# 03_website - the BuildIQ brand website
+# 03_website - the VizoraB brand website
 
 One job: route website work to `BuildIQ-site/`, a static site (no build step) in `BuildIQ-site/public/`, hosted on
 Cloudflare (`BuildIQ-site/wrangler.jsonc`).
