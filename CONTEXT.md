@@ -6,7 +6,7 @@ Each folder is its own git repo; this root repo ignores them. Kit versions are r
 | Folder | GitHub (cactIQ/...) | What it is | State |
 |---|---|---|---|
 | `showcase-kit/` | showcase-kit | shared engine, tests, tools, skills (VERSION 1.44.0) | live: change it via [02_kit-change](02_kit-change/CONTEXT.md) |
-| `Portfolio/` | BuildIQ-portfolio | public portfolio of fictional projects, on Cloudflare | live, kit 1.50.0 |
+| `Portfolio/` | BuildIQ-portfolio | public portfolio of fictional projects, on Cloudflare | live, kit 1.51.0 |
 | `vikas/prod/` | vikasCo-bIQ | client deliverable of the classical two-tower project (real names allowed in this repo only) | live, kit 1.36.1 |
 | `vikas/vikas/` | BuildIQ | the same project frozen as the public demo | leftover, kit 1.26.0 |
 | `FIA-Angan/` | BuildIQ_1_Test | client draft, compact modern mid-rise | waiting on client, kit 1.26.0 |
